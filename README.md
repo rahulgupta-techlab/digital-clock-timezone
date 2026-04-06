@@ -49,7 +49,7 @@ Click the "Remove" button on any clock card to remove it
 ### Reset to Defaults
 Click the "Reset" button to go back to the default 6 timezones
 
-## 🕐 Valid Timezone Examples
+## Valid Timezone Examples
 
 ```
 America/New_York
@@ -74,13 +74,13 @@ America/Mexico_City
 America/Buenos_Aires
 ```
 
-## 📱 Responsive Features
+## Responsive Features
 
 - **Desktop**: Grid layout with 3-4 clocks per row
 - **Tablet**: 2 clocks per row
 - **Mobile**: 1 clock per row, full width
 
-## 🎨 Customization
+## Customization
 
 ### Change Default Timezones
 Edit the `DEFAULT_TIMEZONES` array in `script.js`:
@@ -165,7 +165,7 @@ Works on all modern browsers:
 - [MDN: toLocaleString()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleString)
 - [CSS Grid Guide](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout)
 
-## 📝 License
+## License
 
 This project is open source and available under the MIT License.
 
