@@ -2,7 +2,7 @@
 
 A beautiful, responsive web application that displays the current time across multiple time zones simultaneously. Built with HTML, CSS, and vanilla JavaScript.
 
-## 🌍 Features
+## Features
 
 - **Real-time Updates**: Clocks update every second with current time
 - **Multiple Timezones**: Display clocks for different timezones side by side
@@ -15,7 +15,7 @@ A beautiful, responsive web application that displays the current time across mu
 - **Default Timezones**: Comes with 6 pre-configured timezones globally
 - **Easy Timezone Entry**: Add any valid IANA timezone identifier
 
-## 🚀 Quick Start
+## Quick Start
 
 1. Clone the repository:
 ```bash
@@ -27,7 +27,7 @@ cd digital-clock-timezone
 
 That's it! No dependencies or installation needed.
 
-## 💻 Usage
+## Usage
 
 ### View Default Timezones
 The app loads with 6 default timezones:
@@ -109,20 +109,20 @@ if (timezones.length >= 12) {  // Change 12 to desired limit
 }
 ```
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - **HTML5**: Semantic markup and structure
 - **CSS3**: Flexbox, CSS Grid, gradients, and animations
 - **JavaScript (Vanilla)**: No frameworks or dependencies
 - **IANA Timezone Database**: Built-in browser support
 
-## 📋 IANA Timezone List
+##  IANA Timezone List
 
 The app supports all IANA timezone identifiers. Common format: `Continent/City`
 
 For a complete list, visit: https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
-## 🎯 Features in Detail
+##  Features in Detail
 
 ### Real-time Updates
 - Clocks update every 1000ms (1 second)
@@ -144,13 +144,13 @@ For a complete list, visit: https://en.wikipedia.org/wiki/List_of_tz_database_ti
 - Shows helpful error messages
 - Enforces maximum timezone limit
 
-## 🚫 Limitations
+## Limitations
 
 - Maximum 12 clocks can be displayed simultaneously (for performance)
 - Requires valid IANA timezone identifier
 - Browser must support `toLocaleString()` with timeZone parameter
 
-## 🌐 Browser Support
+## Browser Support
 
 Works on all modern browsers:
 - Chrome 24+
@@ -159,7 +159,7 @@ Works on all modern browsers:
 - Edge 15+
 - Mobile browsers (iOS Safari, Chrome Mobile, etc.)
 
-## 📚 Learning Resources
+## Learning Resources
 
 - [IANA Timezone Database](https://www.iana.org/time-zones)
 - [MDN: toLocaleString()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleString)
@@ -169,7 +169,7 @@ Works on all modern browsers:
 
 This project is open source and available under the MIT License.
 
-## 👨‍💻 Author
+## Author
 
 **Rahul Gupta**
 - Data Scientist | ML Engineer | Full Stack Developer
@@ -177,7 +177,7 @@ This project is open source and available under the MIT License.
 - GitHub: [@rahulgupta-techlab](https://github.com/rahulgupta-techlab)
 - LinkedIn: [rahul-gupta](https://linkedin.com/in/rahul-gupta-49508b144/)
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Feel free to:
 - Fork the repository
@@ -187,7 +187,3 @@ Contributions are welcome! Feel free to:
 ## ⭐ Show Your Support
 
 If you find this useful, please give it a star! ⭐
-
----
-
-Made with ❤️ by Rahul Gupta
